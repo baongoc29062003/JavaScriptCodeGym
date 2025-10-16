@@ -1,0 +1,94 @@
+html,body{
+    width:100%;
+    height:100%;
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    background-color: #CFECA6;
+}
+.container {
+   width: 100%;
+    height: 100%;
+    display: flex;
+    margin:auto;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+
+
+}
+ .container button{
+     width: 200px;
+     height: 100px;
+     background: linear-gradient(145deg, #6ec6ff, #2196f3); /* xanh nước */
+     border: none;
+     color: white;
+     padding: 10px 20px;
+     border-radius: 50px;
+     cursor: pointer;
+     font-size: 16px;
+     font-weight: bold;
+     box-shadow: 0 4px 8px rgba(0,0,0,0.3); /* bóng đổ */
+     transition: all 0.3s ease;
+ }
+.container button:hover{
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+.content{
+    border: none;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    width: 30%;
+    height: auto;
+    padding: 50px;
+    margin: auto;
+    text-align: center;
+    justify-content: center;
+    margin-top: 100px;
+    display: none;
+    background: pink;
+    border-radius: 30px;
+    animation: bounceDown 1s ease forwards;
+    position: relative;
+    bottom: 100%;
+    z-index: 100;
+}
+@keyframes bounceDown {
+    0% {
+        transform: translateY(-200px);
+        opacity: 0;
+    }
+    60% {
+        transform: translateY(30px);
+        opacity: 1;
+    }
+    80% {
+        transform: translateY(-10px);
+    }
+    100% {
+        transform: translateY(0);
+    }
+}
+.content input{
+    margin: 20px;
+    width: 200px;
+    height: 20px;
+    border-radius: 20px;
+    padding: 5px;
+}
+.content button{
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+.thoat{
+    background-color: #f33c3c;
+}
+.tinhDiem{
+    background-color: chartreuse;
+}
+.result{
+    width: 30px;
+
+}

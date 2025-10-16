@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập buổi 7</title>
+    <script src="BaiTapLs7.js"></script>
+    <link rel="stylesheet" href="Baitap7.css">
+</head>
+<body>
+<div class="container">
+    <button onclick="hienThiBT('TinhTb')" >Tính điểm trung bình</button>
+    <button onclick="hienThiBT('NhietDo')">Chuyển đổi nhiệt độ</button>
+    <button onclick="hienThiBT('ChuVi')">Tính chu vi hình tròn</button>
+    <button  onclick="hienThiBT('DienTich')">Tính diện tích hình tròn</button>
+</div>
+
+
+<div class="content" id="TinhTb">
+    <form>
+    <label for="diemLy">Nhập điểm lý</label>
+    <input type="number" id="diemLy" required>
+    <br>
+    <label for="diemHoa">Nhập điểm hóa</label>
+    <input type="number" id="diemHoa" required>
+    <br>
+    <label for="diemSinh">Nhập điểm sinh</label>
+    <input type="number" id="diemSinh" required>
+    <br>
+    <br>
+    <button class="tinhDiem" onclick="tinhDiemTB()" type="button">Tính điểm TB</button>
+    <button class="thoat" onclick="exit('TinhTb')" type="reset">Thoát</button>
+    <br>
+    <label for="result" >Kết quả</label>
+    <input type="text" id="result" class="result" disabled>
+    <br>
+    </form>
+</div>
+
+<div class="content" id="NhietDo">
+    <input type="number" id="DoC" required placeholder="Nhập độ C">
+    <br>
+    <button class="tinhDiem" onclick="chuyenDoiND()" type="button">Chuyển đổi</button>
+    <button class="thoat" onclick="exit('NhietDo')" type="reset">Thoát</button>
+    <br>
+    <input type="number" id="DoF" disabled placeholder="Độ F">
+</div>
+
+<div class="content" id="DienTich">
+    <input type="number" id="BanKinh" required placeholder="Nhập bán kính">
+    <br>
+    <button class="tinhDiem" onclick="tinhDT()" type="button">Tính</button>
+    <button class="thoat" onclick="exit('DienTich')" type="reset">Thoát</button>
+    <br>
+    <input type="number" id="S" disabled placeholder="Diện tích">
+</div>
+
+<div class="content" id="ChuVi">
+    <input type="number" id="DuongKinh" required placeholder="Nhập đường kính">
+    <br>
+    <button class="tinhDiem" onclick="tinhCV()" type="button">Tính</button>
+    <button class="thoat" onclick="exit('ChuVi')" type="reset">Thoát</button>
+    <br>
+    <input type="number" id="C" disabled placeholder="ChuVi">
+</div>
+</body>
+</html>
