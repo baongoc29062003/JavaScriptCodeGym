@@ -12,6 +12,7 @@
     <button onclick="hienThiBT('NhietDo')">Chuyển đổi nhiệt độ</button>
     <button onclick="hienThiBT('ChuVi')">Tính chu vi hình tròn</button>
     <button  onclick="hienThiBT('DienTich')">Tính diện tích hình tròn</button>
+    <button  onclick="hienThiBT('TienTe')">Chuyển đổi tiền tệ</button>
 </div>
 
 
@@ -37,30 +38,57 @@
 </div>
 
 <div class="content" id="NhietDo">
+    <form>
     <input type="number" id="DoC" required placeholder="Nhập độ C">
     <br>
     <button class="tinhDiem" onclick="chuyenDoiND()" type="button">Chuyển đổi</button>
     <button class="thoat" onclick="exit('NhietDo')" type="reset">Thoát</button>
     <br>
     <input type="number" id="DoF" disabled placeholder="Độ F">
+    </form>
 </div>
 
 <div class="content" id="DienTich">
+    <form>
     <input type="number" id="BanKinh" required placeholder="Nhập bán kính">
     <br>
     <button class="tinhDiem" onclick="tinhDT()" type="button">Tính</button>
     <button class="thoat" onclick="exit('DienTich')" type="reset">Thoát</button>
     <br>
     <input type="number" id="S" disabled placeholder="Diện tích">
+    </form>
 </div>
 
 <div class="content" id="ChuVi">
+    <form>
     <input type="number" id="DuongKinh" required placeholder="Nhập đường kính">
     <br>
     <button class="tinhDiem" onclick="tinhCV()" type="button">Tính</button>
     <button class="thoat" onclick="exit('ChuVi')" type="reset">Thoát</button>
     <br>
     <input type="number" id="C" disabled placeholder="ChuVi">
+    </form>
+</div>
+
+<div class="content" id="TienTe">
+    <form>
+    <input type="number" id="Amount" required placeholder="Nhập số tiền muốn đổi">
+    <br>
+    <select name="GT1" id="GT1">
+        <option value="VND">VND</option>
+        <option value="USD">USD</option>
+    </select>
+    <select name="GT2" id="GT2">
+        <option value="VND">VND</option>
+        <option value="USD">USD</option>
+    </select>
+    <br>
+    <br>
+    <button class="tinhDiem" onclick="chuyenDoiTien()" type="button">Chuyển đổi</button>
+    <button class="thoat" onclick="exit('TienTe')" type="reset">Thoát</button>
+    <br>
+    <input type="number" id="ketqua" disabled placeholder="">
+    </form>
 </div>
 </body>
 </html>
